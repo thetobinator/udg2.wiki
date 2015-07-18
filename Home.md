@@ -22,3 +22,6 @@ Mecanim Compatible Rig in Blender
 
 https://www.youtube.com/watch?v=Z9iUm2llVPc
 
+BVHacker
+
+https://github.com/thetobinator/udg2/wiki

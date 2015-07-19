@@ -38,18 +38,21 @@ Use an invisible tunnel to keep players on the highway and a fire to push them  
 [Previous uDeadGame Tutorial Video](https://youtu.be/vVjNdkFJls0)
 
 **Living Inn** -- Hotel map to gain zombies skills, we can make this larger, would be interesting to have some of the citizens flee, crash cars, maybe even have cops show up. 
+[Previous Living Inn Video](https://youtu.be/2FAhmKYtKIM)
 
 **Poncho CO** -- A poncho manufacturing and distribution company (or so it seems) these office workers dont' stand a chance.
 [Previous Poncho CO Video](https://youtu.be/oRnnrjlT6hY)
 
 **Snipers Alley** -- The authorities have been alerted to the zombie horde and have the building surrounded, make your way through the alley with your undead army.
 [Previous Snipers Alley Video](https://youtu.be/D_wS30lx2uk)
+
 **Gauntlet**-- Shambling into a high rise office tower, you take the elevator up, or maybe down?, finding delicious office victims until SWAT crashes the party, then you eat them.
+[Previous Gauntlet Video](https://youtu.be/27U_luAEV40)
 
 **Cargo**-- Shipping Containers everywhere, just what a group of zombies need for mass transit. Get your zombies off the docks and into a nice safe shipping container.
 
 **Village** -- Special delivery, a shipping container full of zombies,...where to ship them,  roll the truck around the map and let the player mash keys to cause the truck to flip and burst open? That'd be cool. Main street is the feast.
+[Previous Village Video](https://youtu.be/TSxXCtu4e4Q)
 
 **Neighborhood** -- The citizens are alert for danger, let's go door to door and see how they  taste  in this apocalypse.
-
 

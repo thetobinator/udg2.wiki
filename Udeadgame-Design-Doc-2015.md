@@ -17,18 +17,18 @@ _A crash!_
 * Exit button
 
 ## Controls
-Click targets or map space a number of times  to send that many  zombies to click location
+* Click targets or map space a number of times  to send that many  zombies to click location
 Zombies are selected for action from a dynamic list based on proximity to player
 
-Press R to cause all zombies to RUSH
-Press F to cause all zombies to follow the player
-Press Space to stop all zombies
-Press Q or E key to fast travel to zombies?
-Z key enables zombie time slow motion that shouldn't effect the camera
-Press number keys to select numbered zombie groups
-Escape to enter pause mode
-H key for help?
-Shift key to run /phase through objects/ or do some poltergeist activity?
+* Press R to cause all zombies to RUSH
+* Press F to cause all zombies to follow the player
+* Press Space to stop all zombies
+* Press Q or E key to fast travel to zombies?
+* Z key enables zombie time slow motion that shouldn't effect the camera
+* Press number keys to select numbered zombie groups
+* Escape to enter pause mode
+* H key for help?
+* Shift key to run /phase through objects/ or do some poltergeist activity?
 
 ## Levels
 **Arcade ** --  Maybe this should be the tutorial map, then the video games can have tutorial instructions on the screens. We can have a uDeadgame machine be the only one working...and it can have some interaction, that takes the player into the rest of the game.

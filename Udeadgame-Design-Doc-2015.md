@@ -11,10 +11,10 @@ _A crash!_
 
 ## Main Menu 
  **uDeadGame**
-New button <<--- put tutorial in first level of NEW
-Continue button
-Options button?
-Exit button
+* New button <<--- put tutorial in first level of NEW
+* Continue button
+* Options button?
+* Exit button
 
 ## Controls
 Click targets or map space a number of times  to send that many  zombies to click location

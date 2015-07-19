@@ -33,14 +33,14 @@ Shift key to run /phase through objects/ or do some poltergeist activity?
 ## Levels
 **Arcade ** --  Maybe this should be the tutorial map, then the video games can have tutorial instructions on the screens. We can have a uDeadgame machine be the only one working...and it can have some interaction, that takes the player into the rest of the game.
 
-**Tutorial** -- Let's put it on the road, with jack knife'd trucks, some vans providing the help text, like it says "Poncho CO", or "Bread" or "Serve and Protect" then blurs/bleeds to be the help text.
+**Tutorial ** -- Let's put it on the road, with jack knife'd trucks, some vans providing the help text, like it says "Poncho CO", or "Bread" or "Serve and Protect" then blurs/bleeds to be the help text.
 Use an invisible tunnel to keep players on the highway and a fire to push them  toward end of the map or should we try a free roam environment? hmm
 
-**Living Inn** -- Hotel map to gain zombies skills, we can make this larger, would be interesting to have some of the citizens flee, crash cars, maybe even have cops show up. 
+**Living Inn ** -- Hotel map to gain zombies skills, we can make this larger, would be interesting to have some of the citizens flee, crash cars, maybe even have cops show up. 
 
-**Poncho CO** -- A poncho manufacturing and distribution company (or so it seems) these office workers dont' stand a chance.
+**Poncho CO ** -- A poncho manufacturing and distribution company (or so it seems) these office workers dont' stand a chance.
 
-**Snipers Alley** -- The authorities have been alerted to the zombie horde and have the building surrounded, make your way through the alley with your undead army.
+**Snipers Alley ** -- The authorities have been alerted to the zombie horde and have the building surrounded, make your way through the alley with your undead army.
 
 **Gauntlet **-- Shambling into a high rise office tower, you take the elevator up, or maybe down?, finding delicious office victims until SWAT crashes the party, then you eat them.
 

@@ -35,13 +35,15 @@ Zombies are selected for action from a dynamic list based on proximity to player
 
 **Tutorial** -- Let's put it on the road, with jack knife'd trucks, some vans providing the help text, like it says "Poncho CO", or "Bread" or "Serve and Protect" then blurs/bleeds to be the help text.
 Use an invisible tunnel to keep players on the highway and a fire to push them  toward end of the map or should we try a free roam environment? hmm
+[Previous uDeadGame Tutorial Video](https://youtu.be/vVjNdkFJls0)
 
 **Living Inn** -- Hotel map to gain zombies skills, we can make this larger, would be interesting to have some of the citizens flee, crash cars, maybe even have cops show up. 
 
 **Poncho CO** -- A poncho manufacturing and distribution company (or so it seems) these office workers dont' stand a chance.
+[Previous Poncho CO Video](https://youtu.be/oRnnrjlT6hY)
 
 **Snipers Alley** -- The authorities have been alerted to the zombie horde and have the building surrounded, make your way through the alley with your undead army.
-
+[Previous Snipers Alley Video](https://youtu.be/D_wS30lx2uk)
 **Gauntlet**-- Shambling into a high rise office tower, you take the elevator up, or maybe down?, finding delicious office victims until SWAT crashes the party, then you eat them.
 
 **Cargo**-- Shipping Containers everywhere, just what a group of zombies need for mass transit. Get your zombies off the docks and into a nice safe shipping container.

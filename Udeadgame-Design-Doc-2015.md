@@ -3,8 +3,11 @@ _Dead and Living It_
 
 Control zombie hordes to devour the living and multiply your power.
 
-Intro
-A vehicle on a snowy road. Credits: Team & Asset sources. A crash!
+## Intro Credits
+A vehicle on a snowy road. 
+Credits: Team & Asset sources. 
+_A crash!_
+
 
 ## Main Menu 
  **uDeadGame**

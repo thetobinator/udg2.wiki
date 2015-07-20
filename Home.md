@@ -8,7 +8,8 @@ That's some fiction I think we should add to the game. Toxins, comets, vaccines,
 
 Or we can skip all background story and subtle clues and just go for the guts of whats fun about zombies...and that ain't just shooting them in the head. No, real zombie time is a warm embrace of cold fingers on someone who screams with excitement at your touch and a passionate kiss that compels your companions to join in your merry parade of undying fun.
 
-Remember when Conan's adopted father asked him what was best in life? What did Conan say?  
+Remember when Conan's adopted father asked him what was best in life?  
+What did Conan say?  
 *Crush your enemies. See them driven before you. Hear the lamentations of their women.*  
 That's uDeadGame in a nutshell: Biting, Fighting, and Blowing things up to the ambient chorus of shrieks and shrill screams while you take over the known world. 
 

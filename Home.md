@@ -15,7 +15,7 @@ What did Conan say?
 *Crush your enemies. See them driven before you. Hear the lamentations of their women.*  
 
 That's uDeadGame in a nutshell:  
-Biting, Fighting, and Blowing things up to the ambient chorus of shrieks and shrill screams while you take over the known world. 
+*Biting, Fighting, and Blowing things up to a chorus of shrill screams while you take over the known world.* 
 
 ![udeadgame600screenshot](http://igame3d.com/udg/udeadgame600screenshot.png)
 

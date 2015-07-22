@@ -10,11 +10,10 @@ So I was working on the "WallParts" and I think I have those ready. 07-19-2015
 The "BlockCity" content that makes up the "Neighborhood" and "Cargo"  maps is ready for use, but its pretty ugly.
 We can use Unity gameobjects for now and save the trouble of tracking the model resources.
 
-### OUCH!  
-_Where I can I want to reduce the required models down to built in Unity objects._
-_For instance I made a nice wooden chair out of some cubes. Now, how to apply rigid body on the fly?_
-_Ha I did it!_
-### This ends up making a lot of files in the unity project.
+
+Where I can I want to reduce the required models down to built in Unity objects._
+For instance I made a nice wooden chair out of some cubes.
+_OUCH!  This ends up making a lot of files in the unity project._
 
 
 

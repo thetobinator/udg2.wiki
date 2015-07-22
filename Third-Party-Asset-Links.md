@@ -1,0 +1,20 @@
+I figure we need to start tracking things we use that are now ours. Perhaps a Fork to keep this stuff on?
+
+### Currently using
+[Ghost Free Roam Camera](https://www.assetstore.unity3d.com/en/#!/content/19250)  
+[Volumetric Lines](https://www.assetstore.unity3d.com/en/#!/content/29160)  
+[Cardboard boxes pack](https://www.assetstore.unity3d.com/en/#!/content/30695)  
+
+### Downloaded and need to test:
+[Warrior Pack Bundle](https://www.assetstore.unity3d.com/en/#!/content/36405)  
+[Mixamo Axe pack](https://www.assetstore.unity3d.com/en/#!/content/35320)  
+[Mixamo Magic Pack](https://www.assetstore.unity3d.com/en/#!/content/36269)  
+[Huge Fbx animations pack part 1](https://www.assetstore.unity3d.com/en/#!/category/137/page/1/sortby/price) 
+ 
+### Still to look at:  
+[All the Animations. Oh joy](https://www.assetstore.unity3d.com/en/#!/category/137/page/1/sortby/price)
+Specifically:
+[Flies](https://www.assetstore.unity3d.com/en/#!/content/13130)  
+[Move Motion Free](https://www.assetstore.unity3d.com/en/#!/content/25900)
+[HUGE FBX Bundle 2.2gig Download](https://www.assetstore.unity3d.com/en/#!/content/19991)
+

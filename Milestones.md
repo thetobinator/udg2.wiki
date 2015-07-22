@@ -6,32 +6,56 @@
 
 July 22 2015 To Do
  
-7. Human see enemies,  
-8. Human fight or flight response  
-9. Human tracks and attacks target
-10. Human Alerts other humans about zombies, triggers fight or flight.
-11. Humans identify furniture debris and use it for barricades.
-12. Humans identify Barricades and build or reinforce.
-13. Alert humans patrol Windows, Doors, and Barricades for zombies
-14. Alert humans search Boxes for ammo and weapons.
+### Humans:  
+See enemies  in field of view.  
+Fight or flight response  
+Tracks and attacks target  
+Alerts other humans about zombies, triggers Fight or Flight.  
+Alert humans patrol Windows, Doors, and Barricades for Zombies  
+Alert Humans Search Boxes for Ammo and Weapons. 
+Alert Humans collect furniture debris for Barricades.  
+Thugs Humans search Boxes, Furniture, Barricades, Humans for Loot.  
+Identify Barricades and Build or Reinforce.  
+Human vs Human Combat between Thugs and everyone else.  
+Seriously Injured  crouch or crawl. Easier targets.  
 
+Friend or Foe system for other humans:Scale of 1 to 10?  
+Below 5, being alerted about zombies or thugs won't cause a helping action  
+Above 5, being alert about zombies or thugs will cause Patrol to location Human doing the alert saw a zombie.  
+Score of 5, Alerted human follows Alerting Human as Team.  
 
-15. Zombie detects closest human (making sound? or in sight?) and attacks on Rush.  
-16. Zombie tracks and attacks clicked targets  
+Humans can turn on each other.   
+Police/Soldiers and Thugs don't like each other.  
+Thugs robbing Humans turns the fight or flight Target to the Thug.  
+Humans killing Thug adds +1 to their friend score?  
+Thugs getting shot at turns their fight or flight Target to the closest non-hostile non Thug target.  
+Thugs do damage to small Furniture and Barricades looking for loot.  
+Ideally avoid walking into the furniture unless they are panic or looting.  
 
-17. Weapons:  -- we had a system for this, generate the weapons, then assign to humans, leave extra weapons on the map to be found in boxes?  
-18. Kicks,  
-19. Clubs and Blades, Sticks and Staves,
-20. Furniture?,  
-21. Pistols,  
-22. Machine gun,  
-23. Grenades,  
-Shotgun,  
-Sniper Rifle,  
+### Zombies:  
+Target clicked Human and Barricades  
+Target closest Human to zombie within field of view of player on Rush.  
+Target closest Barricade to Zombie within field of view of Player on Rush if no Human.  
+Follow Target  
+Rush Target  
+Attack Target  
+Eat Target  
+Play Dead?  
 
-Robot Drones? how unfair.
+### Weapons:  
+Random distribution to boxes, players, furniture?  
+Punch  
+Kick  
+Clubs Blades, Sticks and Staves,  
+Furniture?  
+Pistols  
+Machine gun  
+Grenades  
+Shotgun  
+Sniper Rifle  
+Robot Drones? how unfair.  
 
-14.States and animations needed:  
+### Animations:  
 idle activities  
 building/repair  
 zombie walk  
@@ -40,17 +64,16 @@ human walk
 human crouch  
 human crawl  
 human jump  
-fleeing,  
-  following,  
-  attacking:  
-     leap  
-     grab  
-     sword/club  
-     kick  
-     pistol  
-     rifle  
-     shotgun  
-     grenade  
-  stun, 
-  death, 
-  resurrection  
+frightful fleeing    
+lunge 
+stab/punch  
+sword/club  
+kick  
+pistol  
+rifle  
+throw  
+stun  
+death  
+resurrect    
+
+

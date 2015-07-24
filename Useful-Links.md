@@ -14,4 +14,8 @@
 
 [BVHacker](https://github.com/thetobinator/udg2/wiki)
 
+[MakeHuman](http://www.makehuman.org/download.php)
+
+[MakeHUman Mecanimations in Unity3D tutorial](https://www.youtube.com/watch?v=4oIoh4x7qH0)
+
 [DotNetPerls](http://www.dotnetperls.com/)  Quick C# reference

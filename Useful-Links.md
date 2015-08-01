@@ -19,3 +19,7 @@
 [MakeHUman Mecanimations in Unity3D tutorial](https://www.youtube.com/watch?v=4oIoh4x7qH0)
 
 [DotNetPerls](http://www.dotnetperls.com/)  Quick C# reference
+
+
+[Procedural Mesh Generation in Unity](http://blog.nobel-joergensen.com/2010/12/25/procedural-generated-mesh-in-unity/) This is very cool. The game made with it shows interesting possibilities, and uses our same free textures.
+I'll have to get back to trying this.

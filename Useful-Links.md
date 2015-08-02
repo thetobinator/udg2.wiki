@@ -23,3 +23,6 @@
 
 [Procedural Mesh Generation in Unity](http://blog.nobel-joergensen.com/2010/12/25/procedural-generated-mesh-in-unity/) This is very cool. The game made with it shows interesting possibilities, and uses our same free textures.
 I'll have to get back to trying this.
+
+Wow! [Texture Creator](https://github.com/Staross/Texture-Creator)  
+Texture Creator is a simple unity editor extension to create the different maps you need for the standard shader from a single picture.

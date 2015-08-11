@@ -6,6 +6,7 @@ I figure we need to start tracking things we use that are now ours. Perhaps a Fo
 [Cardboard boxes pack](https://www.assetstore.unity3d.com/en/#!/content/30695)  
 [ToDo](https://www.assetstore.unity3d.com/en/#!/content/15643) 
 
+
 ### Downloaded and need to test:
 [Warrior Pack Bundle](https://www.assetstore.unity3d.com/en/#!/content/36405)  
 [Mixamo Axe pack](https://www.assetstore.unity3d.com/en/#!/content/35320)  
@@ -18,4 +19,9 @@ Specifically:
 [Flies](https://www.assetstore.unity3d.com/en/#!/content/13130)  
 [Move Motion Free](https://www.assetstore.unity3d.com/en/#!/content/25900)
 [HUGE FBX Bundle 2.2gig Download](https://www.assetstore.unity3d.com/en/#!/content/19991)
+
+### Offline until later
+[Free Pistols Weapon HQ # 4](https://www.assetstore.unity3d.com/en/#!/content/27018)
+[Free Machine Guns](https://www.assetstore.unity3d.com/en/#!/content/20611)
+[Uzi](https://www.assetstore.unity3d.com/en/#!/content/20746)
 

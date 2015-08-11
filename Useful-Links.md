@@ -26,3 +26,5 @@ I'll have to get back to trying this.
 
 Wow! [Texture Creator](https://github.com/Staross/Texture-Creator)  
 Texture Creator is a simple unity editor extension to create the different maps you need for the standard shader from a single picture.
+
+[Spruce up your custom Unity inspectors with a preview area!](http://timaksu.com/post/126337219047/spruce-up-your-custom-unity-inspectors-with-a)

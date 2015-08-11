@@ -1,4 +1,6 @@
-I figure we need to start tracking things we use that are now ours. Perhaps a Fork to keep this stuff on?
+I figure we need to start tracking things we use that are not our original content.
+Perhaps a Fork to keep this stuff on? 
+Or just stick to free content and package it all in one nice uDeadGame, that sounds right.
 
 ### Currently using
 [Ghost Free Roam Camera](https://www.assetstore.unity3d.com/en/#!/content/19250)  
@@ -8,16 +10,23 @@ I figure we need to start tracking things we use that are now ours. Perhaps a Fo
 [GDG Breakable Objects](https://www.assetstore.unity3d.com/en/#!/content/16465)  
 [Breakabale Glass](https://www.assetstore.unity3d.com/en/#!/content/9800)  
 [Mesh Saver](https://www.assetstore.unity3d.com/en/#!/content/16508)  
+[Simple Modular Street](https://www.assetstore.unity3d.com/en/#!/content/13811)  
+
 
 [github.com/miktemk/TextureCreator](https://github.com/miktemk/TextureCreator)  
 This is really cool. Will use later in production, as it creates more files!
 
+### Using Outside the Git Updates
+[Prototype Map Editor](https://www.assetstore.unity3d.com/en/#!/content/11919)  
+[EasyRoads Free](https://www.assetstore.unity3d.com/en/#!/content/987)  
 
 ### Downloaded and need to test:
 [Warrior Pack Bundle](https://www.assetstore.unity3d.com/en/#!/content/36405)  
 [Mixamo Axe pack](https://www.assetstore.unity3d.com/en/#!/content/35320)  
 [Mixamo Magic Pack](https://www.assetstore.unity3d.com/en/#!/content/36269)  
 [Huge Fbx animations pack part 1](https://www.assetstore.unity3d.com/en/#!/category/137/page/1/sortby/price) 
+[It's a Road](https://www.assetstore.unity3d.com/en/#!/content/9920)  
+
  
 ### Still to look at:  
 [All the Animations. Oh joy](https://www.assetstore.unity3d.com/en/#!/category/137/page/1/sortby/price)
@@ -26,9 +35,14 @@ Specifically:
 [Move Motion Free](https://www.assetstore.unity3d.com/en/#!/content/25900)
 [HUGE FBX Bundle 2.2gig Download](https://www.assetstore.unity3d.com/en/#!/content/19991)  
 [Cinema Themes LUT Effects](https://www.assetstore.unity3d.com/en/#!/content/20394)  
+[Road Architect](https://www.assetstore.unity3d.com/en/#!/content/15739)  
+
+
 
 ### Offline until later
 [Free Pistols Weapon HQ # 4](https://www.assetstore.unity3d.com/en/#!/content/27018)  
 [Free Machine Guns](https://www.assetstore.unity3d.com/en/#!/content/20611)  
 [Uzi](https://www.assetstore.unity3d.com/en/#!/content/20746)  
+
+
 

@@ -21,7 +21,7 @@ Specifically:
 [HUGE FBX Bundle 2.2gig Download](https://www.assetstore.unity3d.com/en/#!/content/19991)
 
 ### Offline until later
-[Free Pistols Weapon HQ # 4](https://www.assetstore.unity3d.com/en/#!/content/27018)
-[Free Machine Guns](https://www.assetstore.unity3d.com/en/#!/content/20611)
-[Uzi](https://www.assetstore.unity3d.com/en/#!/content/20746)
+[Free Pistols Weapon HQ # 4](https://www.assetstore.unity3d.com/en/#!/content/27018)  
+[Free Machine Guns](https://www.assetstore.unity3d.com/en/#!/content/20611)  
+[Uzi](https://www.assetstore.unity3d.com/en/#!/content/20746)  
 

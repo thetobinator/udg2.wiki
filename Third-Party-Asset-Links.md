@@ -26,7 +26,8 @@ This is really cool. Will use later in production, as it creates more files!
 [Mixamo Magic Pack](https://www.assetstore.unity3d.com/en/#!/content/36269)  
 [Huge Fbx animations pack part 1](https://www.assetstore.unity3d.com/en/#!/category/137/page/1/sortby/price) 
 [It's a Road](https://www.assetstore.unity3d.com/en/#!/content/9920)  
-
+[Avanced Terrain Shaders](https://www.assetstore.unity3d.com/en/#!/content/929)  
+[Advanced Terrain Shaders v22](https://www.assetstore.unity3d.com/en/#!/content/2680)  
  
 ### Still to look at:  
 [All the Animations. Oh joy](https://www.assetstore.unity3d.com/en/#!/category/137/page/1/sortby/price)
@@ -36,6 +37,9 @@ Specifically:
 [HUGE FBX Bundle 2.2gig Download](https://www.assetstore.unity3d.com/en/#!/content/19991)  
 [Cinema Themes LUT Effects](https://www.assetstore.unity3d.com/en/#!/content/20394)  
 [Road Architect](https://www.assetstore.unity3d.com/en/#!/content/15739)  
+[PATileTerrain](https://www.assetstore.unity3d.com/en/#!/content/2042) 
+[Cubiquity voxel engine](https://www.assetstore.unity3d.com/en/#!/content/12689)  
+ 
 
 
 

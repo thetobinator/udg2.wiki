@@ -6,7 +6,8 @@ I figure we need to start tracking things we use that are now ours. Perhaps a Fo
 [Cardboard boxes pack](https://www.assetstore.unity3d.com/en/#!/content/30695)  
 [ToDo](https://www.assetstore.unity3d.com/en/#!/content/15643)  
 
-[github.com/miktemk/TextureCreator](https://github.com/miktemk/TextureCreator) This is really cool. Will use later in production, as it creates more files!
+[github.com/miktemk/TextureCreator](https://github.com/miktemk/TextureCreator)  
+This is really cool. Will use later in production, as it creates more files!
 
 
 ### Downloaded and need to test:

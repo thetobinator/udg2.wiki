@@ -23,7 +23,7 @@ WOW!
 [Prototype Map Editor](https://www.assetstore.unity3d.com/en/#!/content/11919)  
 [EasyRoads Free](https://www.assetstore.unity3d.com/en/#!/content/987)  
 [World Builder](https://www.assetstore.unity3d.com/en/#!/content/11333)  
-
+[Terrain Assets](https://www.assetstore.unity3d.com/en/#!/content/6)  
 
 ### Downloaded and need to test:
 [Warrior Pack Bundle](https://www.assetstore.unity3d.com/en/#!/content/36405)  

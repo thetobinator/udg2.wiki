@@ -33,6 +33,8 @@ WOW!
 [It's a Road](https://www.assetstore.unity3d.com/en/#!/content/9920)  
 [Avanced Terrain Shaders](https://www.assetstore.unity3d.com/en/#!/content/929)  
 [Advanced Terrain Shaders v22](https://www.assetstore.unity3d.com/en/#!/content/2680)  
+[Create Script Dialog](https://www.assetstore.unity3d.com/en/#!/content/2668) Scriptable uDeadGame?  
+
  
 ### Still to look at:  
 [All the Animations. Oh joy](https://www.assetstore.unity3d.com/en/#!/category/137/page/1/sortby/price)

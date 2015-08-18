@@ -31,3 +31,4 @@ Texture Creator is a simple unity editor extension to create the different maps 
 
 Let's look at GZipStream support, This is for Windows here on (GitHub)[https://github.com/Hitcents/Unity.IO.Compression] and here [on the Asset Store](https://www.assetstore.unity3d.com/en/#!/content/31902)  
 
+[Customizing the Unity Inspector without editor scripts](http://www.michaeljohnstephens.com/devblog/organizing-the-unity-inspector-without-editor-scripts)

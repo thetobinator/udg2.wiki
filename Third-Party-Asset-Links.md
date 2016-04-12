@@ -34,7 +34,7 @@ WOW!
 [Avanced Terrain Shaders](https://www.assetstore.unity3d.com/en/#!/content/929)  
 [Advanced Terrain Shaders v22](https://www.assetstore.unity3d.com/en/#!/content/2680)  
 [Create Script Dialog](https://www.assetstore.unity3d.com/en/#!/content/2668) Scriptable uDeadGame?  
-
+[Unity Multipurpose Avatar](https://www.assetstore.unity3d.com/en/#!/content/35611)
  
 ### Still to look at:  
 [All the Animations. Oh joy](https://www.assetstore.unity3d.com/en/#!/category/137/page/1/sortby/price)

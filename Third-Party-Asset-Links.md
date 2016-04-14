@@ -50,6 +50,7 @@ Specifically:
  
 
 This looks great. [ScriptableObjects configs](https://github.com/nicloay/Node-Inspector/wiki/Quick-Start)
+[Reddit thread about that](https://www.reddit.com/r/Unity2D/comments/4bc7e8/opensource_grapheditor/)
 
 ### Offline until later
 [Free Pistols Weapon HQ # 4](https://www.assetstore.unity3d.com/en/#!/content/27018)  

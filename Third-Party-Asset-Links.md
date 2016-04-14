@@ -38,17 +38,18 @@ WOW!
  
 ### Still to look at:  
 [All the Animations. Oh joy](https://www.assetstore.unity3d.com/en/#!/category/137/page/1/sortby/price)
+
 Specifically:
 [Flies](https://www.assetstore.unity3d.com/en/#!/content/13130)  
 [Move Motion Free](https://www.assetstore.unity3d.com/en/#!/content/25900)
-[HUGE FBX Bundle 2.2gig Download](https://www.assetstore.unity3d.com/en/#!/content/19991)  
+[HUGE FBX Bundle 2.2gig Download](https://www.assetstore.unity3d.com/en/#!/content/19991)  -- I think this in the git.
 [Cinema Themes LUT Effects](https://www.assetstore.unity3d.com/en/#!/content/20394)  
 
 [PATileTerrain](https://www.assetstore.unity3d.com/en/#!/content/2042) 
 [Cubiquity voxel engine](https://www.assetstore.unity3d.com/en/#!/content/12689)  
  
 
-
+This looks great. [ScriptableObjects configs](https://github.com/nicloay/Node-Inspector/wiki/Quick-Start)
 
 ### Offline until later
 [Free Pistols Weapon HQ # 4](https://www.assetstore.unity3d.com/en/#!/content/27018)  

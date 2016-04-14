@@ -1,4 +1,5 @@
-`using UnityEditor;
+`
+using UnityEditor;
 using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
@@ -220,4 +221,5 @@ namespace Utilities
         #endregion //end controlplusarrowkeymenuaction
     }
 
-} // end namespace Utilities`
+} // end namespace Utilities
+`

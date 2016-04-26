@@ -32,3 +32,15 @@ Texture Creator is a simple unity editor extension to create the different maps 
 Let's look at GZipStream support, This is for Windows here on (GitHub)[https://github.com/Hitcents/Unity.IO.Compression] and here [on the Asset Store](https://www.assetstore.unity3d.com/en/#!/content/31902)  
 
 [Customizing the Unity Inspector without editor scripts](http://www.michaeljohnstephens.com/devblog/organizing-the-unity-inspector-without-editor-scripts)
+
+[UMA : Unity Multipurpose Avatar](https://www.assetstore.unity3d.com/en/#!/content/13930)
+
+[Practical Guide To Unity Multipurpose Avatar](https://youtu.be/XN0E1G2ylbs?list=PLkDHFObfS19wRJ9vvaDTwCe-zRPv9jI25)
+
+[Assets for the practical Guide to Unity from Secret Anorak](http://secretanorak.co.uk/downloads/)
+
+[UMA Grunge pack, survivor/zombie making overlays](https://www.assetstore.unity3d.com/en/#!/content/35947)
+
+[Procedural City Generation in Unity3D](http://cybercritics-critic.blogspot.com/2015/08/procedural-city-generation-in-unity3d.html)
+
+[Building Crafter](https://www.assetstore.unity3d.com/en/#!/content/56380)$50

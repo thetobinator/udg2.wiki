@@ -37,9 +37,11 @@ Let's look at GZipStream support, This is for Windows here on (GitHub)[https://g
 
 [Practical Guide To Unity Multipurpose Avatar](https://youtu.be/XN0E1G2ylbs?list=PLkDHFObfS19wRJ9vvaDTwCe-zRPv9jI25)
 
-[Assets for the practical Guide to Unity from Secret Anorak](http://secretanorak.co.uk/downloads/)
+[Assets for the practical Guide to UMA from Secret Anorak](http://secretanorak.co.uk/downloads/)
 
 [UMA Grunge pack, survivor/zombie making overlays](https://www.assetstore.unity3d.com/en/#!/content/35947)
+
+[UMA 2.0 & Blender 2.76b Custom Content Creation Part 1: Introduction](https://youtu.be/_c8lrr-BOnM)
 
 [Procedural City Generation in Unity3D](http://cybercritics-critic.blogspot.com/2015/08/procedural-city-generation-in-unity3d.html)
 

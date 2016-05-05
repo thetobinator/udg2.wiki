@@ -43,6 +43,8 @@ Let's look at GZipStream support, This is for Windows here on (GitHub)[https://g
 
 [UMA 2.0 & Blender 2.76b Custom Content Creation Part 1: Introduction](https://youtu.be/_c8lrr-BOnM)
 
+[uma wiki / content creation](http://uma.unity3d.com/wiki/index.php/Content_Creation)
+
 [Procedural City Generation in Unity3D](http://cybercritics-critic.blogspot.com/2015/08/procedural-city-generation-in-unity3d.html)
 
 [Building Crafter](https://www.assetstore.unity3d.com/en/#!/content/56380)$50

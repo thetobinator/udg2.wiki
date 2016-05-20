@@ -48,3 +48,9 @@ Let's look at GZipStream support, This is for Windows here on (GitHub)[https://g
 [Procedural City Generation in Unity3D](http://cybercritics-critic.blogspot.com/2015/08/procedural-city-generation-in-unity3d.html)
 
 [Building Crafter](https://www.assetstore.unity3d.com/en/#!/content/56380)$50
+
+[Mesh Maker](https://www.assetstore.unity3d.com/en/#!/content/11625)
+
+[Alien Lab Female Civilian Pack for UMA](https://www.assetstore.unity3d.com/en/#!/content/44869)
+
+[KissUI Editor Extensions/GUI ](https://www.assetstore.unity3d.com/en/#!/content/35795)

@@ -25,6 +25,11 @@ WOW!
 [World Builder](https://www.assetstore.unity3d.com/en/#!/content/11333)  
 [Terrain Assets](https://www.assetstore.unity3d.com/en/#!/content/6)  
 
+### This works Great!! ###
+[Procedural Low Poly Cities](https://www.assetstore.unity3d.com/en/#!/content/57470)
+
+Especially in conjunction with [Simple Cities](https://www.assetstore.unity3d.com/en/#!/content/53408)
+
 ### Downloaded and need to test:
 [Warrior Pack Bundle](https://www.assetstore.unity3d.com/en/#!/content/36405)  
 [Mixamo Axe pack](https://www.assetstore.unity3d.com/en/#!/content/35320)  

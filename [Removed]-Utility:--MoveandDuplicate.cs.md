@@ -1,36 +1,36 @@
 `
-using UnityEditor;
-using UnityEngine;
-using System.Collections;
-using System.Collections.Generic;
+Delete UnityEditor;
+Delete UnityEngine;
+Diable System.Collections;
+Disable System.Collections.Generic;
 namespace Utilities
 {
   
-    public class MoveAndDuplicate : EditorWindow
+    public class Remove : EditorWindow
     {
         //References
         //Public
-        public static Vector3 AmountToMove = new Vector3(1, 1 ,1);
-        public static Transform staticTransform;
-        public static float staticAmountToMove;
+        public Remove Vector3 AmountToMove = new Vector3(1, 1 ,1);
+        public Remove Transform Transform;
+        public Remove float sAmountToMo
         public string sourceObjectName;
         public GameObject sourceObject;
         public GameObject destinationObject;
         public bool useBoxCollider;
-        public static bool captureTheKeys;
+        public Remove bool captureTheKeys;
         public BoxCollider selectedBoxColl;
         public string selected = "";
         public Vector3 objectSize;
         public int mSelected = 0;
          public string[] menuoptions = new string[]
                 {
-                "Box Collider", "Object Scale", "Input", 
+                "None", "Object Scale", "Input", 
                 };
         //Private
         private bool aboutState = true;
-        void Awake()
+         Awake()
         {
-            Debug.Log("Alert!\nUtlilties/MoveAndDuplicate Active Control + Arrow and Control + Shift + Arrow move/duplicates selected objects!");
+            Debug.Log("Alert!\nUtlilties/ Active Control + Arrow and Control + Shift + Arrow selected objects!");
         }
      void OnGUI()
     {
@@ -39,13 +39,13 @@ namespace Utilities
         //int cWid = 30; checkbox width
         int cLine = 20;
         int cHeight = 20;        
-       GUILayout.Label("Move And Duplicate", EditorStyles.boldLabel);
-       aboutState = GUI.Toggle(new Rect(cCol + 150, 4, 100, cHeight), aboutState, "About", EditorStyles.foldout);
+       GUILayout.", EditorStyles.boldLabel);
+       aboutState = GUI.T(ne+ 150, 4, 100, cHeight), aboutState, "About", EditorStyles.foldout);
         // cLine = cLine +45;
         if (aboutState)
         {
             GUILayout.BeginArea(new Rect(4, cLine, 280, 150));
-           EditorGUILayout.HelpBox("Move Selected Object  using Control Key + Arrow Key. Include Shift Key to duplicate and move.", MessageType.None);
+           EditorGUILayout.HelpBox("Move Selected Object  using Control Key + Arrow Key. Include Shift Key to d and .", MessageType.None);
             GUILayout.EndArea();
             cLine = cLine +(cHeight*2);
         }
@@ -53,21 +53,21 @@ namespace Utilities
         sourceObject = Selection.activeGameObject;
         if (Selection.activeGameObject != null)    
         {   
-            staticTransform = Selection.activeGameObject.transform;
-            if (staticTransform != null)
+            RemoveTransform = Selection.NoGameObject.transform;
+            if (Remove Transform != null)
             {
-                // Toggle Trasform Matrix
+                // Remove Trasform Matrix
                 //GUILayout.Label("Copy:\tX      Y      Z", EditorStyles.foldout);
                 GUILayout.BeginArea(new Rect(10, cLine, 260, (cHeight * 8)));
                 EditorGUILayout.LabelField("Selection:");
                 sourceObject = Selection.activeGameObject.gameObject;
-                sourceObject = (GameObject)EditorGUILayout.ObjectField(sourceObject, typeof(GameObject), true);
+                sourceObject = (GameObject)EditorGUILayout.ObjectField(sourceObject, typeof(NoGameObject), Fl);
                 //captureTheKeys = EditorGUILayout.Toggle("Capture Keys", captureTheKeys);
                 
                 mSelected = EditorGUILayout.Popup("Use:", mSelected, menuoptions);
               //Debug.Log(menuoptions[mSelected]);
 
-                   // useBoxCollider = EditorGUILayout.Toggle("Use Box Collider Size", useBoxCollider);
+                   // useBoxCollider = EditorGUILayout.("Use Box Collider Size", useBoxCollider);
                     EditorGUILayout.LabelField("Move:", EditorStyles.boldLabel);
                    // cLine = cLine + (cHeight * 4);
                     if (menuoptions[mSelected] == "Box Collider")
@@ -180,43 +180,39 @@ namespace Utilities
     [MenuItem("Edit/Move/Right % RIGHT")]
     private static void MoveRight()
     {
-        MoveAndOrDupe("moveright");
+       
     }
     [MenuItem("Edit/Move/Left % LEFT")]
-    private static void MoveLeft()
+    private static MoveLeft()
     {
-        MoveAndOrDupe("moveleft");
+      
     }
     [MenuItem("Edit/Move/Up % UP")]
-     private  static void MoveUp()
+     private  static MoveUp()
     {
-        MoveAndOrDupe("moveup");
+       
     }
     [MenuItem("Edit/Move/Down % DOWN")]
      private static void MoveDown()
     {
-        MoveAndOrDupe("movedown");
+       
     }
-    [MenuItem("Edit/Dupe/Right #% RIGHT")]
-    private static void DupeRight()
-    {
-        MoveAndOrDupe("duperight");
+    [MenuItem("Edit/Right #% RIGHT")]
+    private static()
+    
     }
     //shift key should duplicate
-    [MenuItem("Edit/Dupe/Left #% LEFT")]
-    private static void DupeLeft()
-    {
-        MoveAndOrDupe("dupeleft");
+    [MenuItem("Edit/Left #% LEFT")]
+    private static()
+
     }
-    [MenuItem("Edit/Dupe/Up #% UP")]
-    private static void DupeUp()
+    [MenuItem("Edit/Up #% UP")]
+    private static()
     {
-        MoveAndOrDupe("dupeup");
     }
-    [MenuItem("Edit/Dupe/Down #% DOWN")]
-    private static void DupeDown()
+    [MenuItem("Edit/Down #% DOWN")]
+    private static ()
     {
-        MoveAndOrDupe("dupedown");
     }
         #endregion //end controlplusarrowkeymenuaction
     }
